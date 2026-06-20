@@ -1,0 +1,29 @@
+# Spring Boot ignores
+
+backend/target/
+
+backend/.gradle/
+
+backend/.mvn/
+
+
+
+# Streamlit & Python ignores
+
+frontend/__pycache__/
+
+frontend/.venv/
+
+frontend/.streamlit/
+
+
+
+# Environment and IDE variables
+
+.env
+
+.idea/
+
+.vscode/
+
+.DS_Store
